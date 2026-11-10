@@ -1,0 +1,17 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.git/
+.github/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.env
+var/
+*.sqlite3*
+docs/video/recordings/
+tests/
+dist/
+build/
+*.egg-info/
