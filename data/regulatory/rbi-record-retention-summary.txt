@@ -1,0 +1,51 @@
+DOCUMENT_ID: rbi-record-retention-summary
+TITLE: RBI record maintenance and retention obligations (paraphrased summary)
+REGULATOR: RBI
+PROVENANCE: paraphrase
+SOURCE_URL: https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=11566
+
+IMPORTANT: Paraphrased summary prepared for the Agent Mesh demo dataset. Not
+regulatory text. Verify every obligation at the source URL before acting on a
+finding that cites this document.
+
+Clause 1 - Records to be maintained
+The entity must maintain records of all transactions, including the nature and
+value of the transaction, whether the transaction was a single transaction or a
+series of connected transactions, the date on which it was conducted, and the
+parties to it. Records must be sufficient to permit reconstruction of
+individual transactions.
+
+Clause 2 - Retention period for transaction records
+Records of transactions must be retained for at least five years from the date
+of the transaction. Where a transaction has been reported to the Financial
+Intelligence Unit, the supporting records must be retained for at least five
+years from the date of the report.
+
+Clause 3 - Retention period for identification records
+Records of the identity of clients, including copies of officially valid
+documents obtained during customer due diligence, must be retained for at least
+five years after the business relationship has ended or the account has been
+closed, whichever is later.
+
+Clause 4 - Form and retrievability
+Records may be maintained in physical or electronic form. Whichever form is
+used, the records must be retrievable within a reasonable time on request from
+the regulator or a competent authority, and the entity must be able to
+demonstrate the integrity of electronic records.
+
+Clause 5 - Confidentiality
+Information obtained for customer due diligence purposes must be treated as
+confidential and used only for the purposes for which it was collected.
+Disclosure requires a lawful basis, and the fact that a suspicious transaction
+report has been filed must not be disclosed to the customer.
+
+Clause 6 - Data residency
+Where records are maintained with a service provider, the entity remains
+responsible for compliance. Payment system data must be stored in a system
+located in India in accordance with the applicable storage directions, and the
+entity must be able to produce it to the regulator on demand.
+
+Clause 7 - Destruction
+Records must not be destroyed before the end of the applicable retention
+period, and must not be destroyed at all while they are the subject of an
+ongoing investigation, proceeding or regulatory enquiry.

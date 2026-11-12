@@ -1,0 +1,45 @@
+DOCUMENT_ID: sebi-grievance-scores-summary
+TITLE: SEBI investor grievance redressal via SCORES (paraphrased summary)
+REGULATOR: SEBI
+PROVENANCE: paraphrase
+SOURCE_URL: https://www.sebi.gov.in/legal/master-circulars/jul-2023/master-circular-for-online-resolution-of-disputes-in-the-indian-securities-market_74794.html
+
+IMPORTANT: Paraphrased summary prepared for the Agent Mesh demo dataset. Not
+regulatory text.
+
+Clause 1 - Registration on the complaint platform
+Every regulated entity must register on the regulator's complaint redressal
+platform and must keep its registration details, including the contact details
+of the designated officer, current.
+
+Clause 2 - Acknowledgement and resolution timelines
+A complaint received through the platform must be acknowledged promptly and an
+action taken report must be filed within the prescribed period, which is
+counted in calendar days from receipt of the complaint. Failure to file an
+action taken report within the period is itself treated as a lapse.
+
+Clause 3 - Escalation
+If the complainant is not satisfied with the resolution, the complaint may be
+escalated for review. The entity must respond to an escalated complaint within
+the timeline prescribed for the review stage.
+
+Clause 4 - Designated officer
+The entity must designate an officer responsible for grievance redressal, and
+must publish that officer's name and contact details on its website along with
+the escalation matrix.
+
+Clause 5 - Record of complaints
+A register of complaints must be maintained recording the date of receipt, the
+nature of the complaint, the action taken and the date of closure. The register
+must be available for inspection.
+
+Clause 6 - Periodic reporting
+The entity must report the status of complaints, including the number received,
+resolved and pending, at the frequency prescribed, and must place a summary
+before its board or governing body.
+
+Clause 7 - Online dispute resolution
+Where a complaint is not resolved through the platform, the dispute may proceed
+to the online dispute resolution mechanism. The entity must participate in that
+mechanism and must bear the costs apportioned to it under the applicable
+framework.

@@ -1,0 +1,59 @@
+{
+  "readme": "Provenance metadata for everything in data/regulatory/. The bundled .txt files are PARAPHRASED SUMMARIES written for this demo, not regulatory text. They exist so the application can run immediately without redistributing documents whose licence terms are unclear. Run scripts/fetch_regulatory_sources.py to download the official documents from the URLs below into data/regulatory/official/; the document MCP server indexes those too and marks them provenance=official.",
+  "documents": [
+    {
+      "document_id": "rbi-kyc-md-2016-summary",
+      "title": "RBI Master Direction - Know Your Customer (paraphrased summary)",
+      "regulator": "RBI",
+      "provenance": "paraphrase",
+      "official_title": "Master Direction - Know Your Customer (KYC) Direction, 2016 (as amended)",
+      "source_url": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=11566",
+      "notes": "Clause numbers in the summary refer to the structure of the official Master Direction. Always verify against the source before relying on a finding."
+    },
+    {
+      "document_id": "rbi-outsourcing-2023-summary",
+      "title": "RBI Outsourcing of IT Services - Master Direction (paraphrased summary)",
+      "regulator": "RBI",
+      "provenance": "paraphrase",
+      "official_title": "Master Direction on Outsourcing of Information Technology Services, 2023",
+      "source_url": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12486",
+      "notes": "Covers governance of material IT outsourcing, due diligence and exit planning."
+    },
+    {
+      "document_id": "rbi-cyber-incident-summary",
+      "title": "RBI Cyber Security Framework - incident reporting (paraphrased summary)",
+      "regulator": "RBI",
+      "provenance": "paraphrase",
+      "official_title": "Cyber Security Framework in Banks (DBS.CO/CSITE/BC.11/33.01.001/2015-16)",
+      "source_url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=10435",
+      "notes": "Incident reporting timelines are the most frequently cited obligation in this circular."
+    },
+    {
+      "document_id": "sebi-cscrf-2024-summary",
+      "title": "SEBI Cybersecurity and Cyber Resilience Framework (paraphrased summary)",
+      "regulator": "SEBI",
+      "provenance": "paraphrase",
+      "official_title": "Cybersecurity and Cyber Resilience Framework (CSCRF) for SEBI Regulated Entities",
+      "source_url": "https://www.sebi.gov.in/legal/circulars/aug-2024/cybersecurity-and-cyber-resilience-framework-cscrf-for-sebi-regulated-entities-res-_85964.html",
+      "notes": "Applies a graded set of obligations depending on the size and type of regulated entity."
+    },
+    {
+      "document_id": "sebi-grievance-scores-summary",
+      "title": "SEBI investor grievance redressal via SCORES (paraphrased summary)",
+      "regulator": "SEBI",
+      "provenance": "paraphrase",
+      "official_title": "Redressal of investor grievances through the SEBI Complaint Redressal (SCORES) platform",
+      "source_url": "https://www.sebi.gov.in/legal/master-circulars/jul-2023/master-circular-for-online-resolution-of-disputes-in-the-indian-securities-market_74794.html",
+      "notes": "Timelines for acknowledging and resolving investor complaints."
+    },
+    {
+      "document_id": "rbi-record-retention-summary",
+      "title": "RBI record maintenance and retention obligations (paraphrased summary)",
+      "regulator": "RBI",
+      "provenance": "paraphrase",
+      "official_title": "Master Direction - Know Your Customer, Chapter VIII (Record Management), read with PMLA rules",
+      "source_url": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=11566",
+      "notes": "Retention periods derive from the PML Rules; the Master Direction restates them."
+    }
+  ]
+}

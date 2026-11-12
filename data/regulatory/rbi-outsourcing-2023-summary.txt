@@ -1,0 +1,62 @@
+DOCUMENT_ID: rbi-outsourcing-2023-summary
+TITLE: RBI Outsourcing of IT Services - Master Direction (paraphrased summary)
+REGULATOR: RBI
+PROVENANCE: paraphrase
+SOURCE_URL: https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12486
+
+IMPORTANT: Paraphrased summary prepared for the Agent Mesh demo dataset. Not
+regulatory text.
+
+Clause 1 - Core principle
+Outsourcing an activity does not transfer the regulated entity's obligations.
+The entity remains accountable to the regulator and to its customers for any
+activity it outsources, and the regulator's right to access records and
+premises is not diminished by outsourcing.
+
+Clause 2 - Board-approved policy
+The entity must have a board-approved IT outsourcing policy covering the
+criteria for deciding what may be outsourced, delegation of authority, the
+assessment of materiality, and the governance arrangements that apply to each
+category of arrangement.
+
+Clause 3 - Materiality assessment
+Each arrangement must be assessed for materiality, taking into account the
+impact of a failure on operations, reputation and customers, the cost of the
+arrangement relative to total costs, the ability to bring the activity back
+in-house, and the aggregate exposure to a single service provider.
+
+Clause 4 - Due diligence
+Before entering into an arrangement, the entity must conduct due diligence on
+the service provider covering financial soundness, technical competence,
+operational capability, reputation, business continuity arrangements and
+compliance with applicable law. Due diligence must be repeated periodically for
+material arrangements.
+
+Clause 5 - Contractual requirements
+The contract must be in writing and must address, as a minimum: the scope of
+services, service levels and performance metrics, confidentiality and data
+protection obligations, the regulator's and the entity's right to audit and
+inspect, incident notification obligations, subcontracting restrictions,
+business continuity and disaster recovery commitments, and termination and
+exit assistance.
+
+Clause 6 - Concentration risk
+The entity must monitor concentration risk arising from dependence on a single
+service provider or on a small number of providers for material activities, and
+must report the position to the board or a committee of the board.
+
+Clause 7 - Monitoring and oversight
+Material arrangements must be subject to ongoing monitoring against the agreed
+service levels, with a named officer responsible for each arrangement.
+Deficiencies must be escalated and tracked to closure.
+
+Clause 8 - Business continuity and exit
+The entity must maintain and periodically test business continuity plans for
+material outsourced activities, and must have a documented exit strategy that
+allows the activity to be transferred to another provider or brought back
+in-house without unacceptable disruption to customers.
+
+Clause 9 - Cross-border arrangements
+Where the service provider is located outside India, the entity must satisfy
+itself that the arrangement does not impede the regulator's access to data and
+that applicable data localisation requirements continue to be met.

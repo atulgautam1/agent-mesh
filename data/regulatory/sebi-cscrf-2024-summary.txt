@@ -1,0 +1,60 @@
+DOCUMENT_ID: sebi-cscrf-2024-summary
+TITLE: SEBI Cybersecurity and Cyber Resilience Framework (paraphrased summary)
+REGULATOR: SEBI
+PROVENANCE: paraphrase
+SOURCE_URL: https://www.sebi.gov.in/legal/circulars/aug-2024/cybersecurity-and-cyber-resilience-framework-cscrf-for-sebi-regulated-entities-res-_85964.html
+
+IMPORTANT: Paraphrased summary prepared for the Agent Mesh demo dataset. Not
+regulatory text.
+
+Clause 1 - Applicability
+The framework applies to regulated entities in the securities market and sets
+graded obligations by entity category. An entity must first determine the
+category it falls into, because the baseline controls, the audit frequency and
+the reporting obligations all follow from that classification.
+
+Clause 2 - Governance
+The board or an equivalent governing body is accountable for cyber resilience.
+A designated officer must be appointed to be responsible for the cybersecurity
+programme, and the governing body must review the programme and the entity's
+cyber risk posture at a defined frequency.
+
+Clause 3 - Identification of critical systems
+The entity must maintain an inventory of its critical systems and of the data
+they process, classify them by criticality, and keep the inventory current.
+Controls are expected to be proportionate to the classification.
+
+Clause 4 - Protection measures
+Baseline protection measures include network segmentation, hardening of
+endpoints and servers, encryption of data in transit and at rest for sensitive
+data, multi-factor authentication for remote and privileged access, and
+centralised logging with defined retention.
+
+Clause 5 - Detection and monitoring
+The entity must have the capability to detect anomalous activity on critical
+systems, whether through its own security operations centre or a managed
+service, and must retain logs for the prescribed period so that an incident can
+be reconstructed.
+
+Clause 6 - Incident response and reporting
+Cyber incidents must be reported to the regulator and to the relevant
+authorities within the prescribed timelines, followed by a root cause analysis.
+The incident response plan must be documented, must assign decision rights, and
+must be tested periodically.
+
+Clause 7 - Recovery
+Recovery time and recovery point objectives must be defined for critical
+systems and must be demonstrated through periodic testing, including scenarios
+that assume the primary site is unavailable.
+
+Clause 8 - Audit and assurance
+The entity must undergo cyber audits at the frequency prescribed for its
+category, and must submit the audit report together with a plan to close the
+gaps identified. Closure of audit findings must be tracked and reported to the
+governing body.
+
+Clause 9 - Third party and supply chain
+Where critical functions depend on third parties, the entity must assess the
+cyber posture of those parties, impose contractual obligations covering
+incident notification and audit rights, and include the dependency in its own
+resilience testing.

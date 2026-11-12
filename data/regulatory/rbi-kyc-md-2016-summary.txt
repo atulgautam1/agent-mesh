@@ -1,0 +1,85 @@
+DOCUMENT_ID: rbi-kyc-md-2016-summary
+TITLE: RBI Master Direction - Know Your Customer (paraphrased summary)
+REGULATOR: RBI
+PROVENANCE: paraphrase
+SOURCE_URL: https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=11566
+
+IMPORTANT: This file is a paraphrased summary prepared for the Agent Mesh demo
+dataset. It is not regulatory text and must not be quoted as such. Clause
+numbers indicate where the corresponding obligation sits in the official Master
+Direction so a reviewer can verify it at the source URL above.
+
+Clause 1 - Scope
+Regulated entities, including banks, NBFCs and payment system operators, must
+maintain a board-approved KYC policy. The policy is expected to cover customer
+acceptance, customer identification procedures, transaction monitoring and risk
+management, and it must be reviewed periodically.
+
+Clause 2 - Customer acceptance policy
+No account may be opened in an anonymous or fictitious name. The entity must
+not open an account where it is unable to apply customer due diligence, for
+example because the customer is non-cooperative or the documents supplied
+cannot be verified. The policy must set out the circumstances in which a
+customer may be permitted to act on behalf of another person.
+
+Clause 3 - Customer identification procedure
+The entity must identify every customer and verify identity using reliable,
+independent source documents, data or information. Identification is required
+at the time of commencing an account-based relationship, when carrying out an
+occasional transaction above the prescribed threshold, when there is doubt
+about the veracity of previously obtained data, and when a wire transfer is
+carried out.
+
+Clause 3.1 - Officially valid documents
+Identity and address verification relies on officially valid documents. Where
+a customer submits a document that does not contain current address details,
+the entity must obtain a further document evidencing the current address within
+the period allowed for that category of customer.
+
+Clause 4 - Risk categorisation
+Customers must be categorised as low, medium or high risk based on factors such
+as identity, social and financial status, nature of business activity and
+information about the client's business and their location. The risk category
+and its basis must be recorded, and the categorisation must be reviewed at
+least once every six months.
+
+Clause 5 - Enhanced due diligence
+Enhanced due diligence applies to high risk customers, politically exposed
+persons and their relatives and close associates, and to relationships with
+correspondent banks. Enhanced due diligence includes obtaining senior
+management approval before establishing the relationship and establishing the
+source of funds.
+
+Clause 6 - Ongoing due diligence and monitoring
+The entity must monitor transactions on a continuous basis to ensure that they
+are consistent with its knowledge of the customer, the customer's business and
+risk profile. Systems must be capable of generating alerts for transactions
+that are inconsistent with the stated profile, and alerts must be reviewed
+within a defined timeframe by staff independent of the business relationship.
+
+Clause 7 - Periodic updation
+KYC records must be updated periodically: at least once every two years for
+high risk customers, once every eight years for medium risk customers and once
+every ten years for low risk customers, measured from the date of account
+opening or the last KYC update.
+
+Clause 8 - Reporting
+The principal officer is responsible for reporting cash transactions, suspicious
+transactions, counterfeit currency reports and non-profit organisation
+transaction reports to the Financial Intelligence Unit within the timelines
+prescribed under the Prevention of Money Laundering Act and the rules made
+under it. A suspicious transaction report must be filed promptly after the
+entity concludes, after due enquiry, that a transaction is suspicious, and in
+any case within the period prescribed by the rules.
+
+Clause 9 - Designated officers
+The entity must appoint a designated director and a principal officer, and must
+report their names and contact details to the Financial Intelligence Unit. The
+principal officer must have sufficient seniority and authority to discharge
+their responsibilities independently.
+
+Clause 10 - Staff training and audit
+Ongoing employee training must be provided so that staff understand the KYC
+policy and their obligations under it. The internal audit function must
+specifically verify compliance with KYC and anti-money-laundering requirements
+and report deviations to the audit committee.

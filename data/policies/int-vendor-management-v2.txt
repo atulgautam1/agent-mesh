@@ -1,0 +1,64 @@
+DOCUMENT_ID: int-vendor-management-v2
+TITLE: Northwind Finance - IT Vendor Management Standard v2.0
+REGULATOR: INTERNAL
+PROVENANCE: synthetic
+SOURCE_URL: n/a - synthetic internal policy written for the Agent Mesh demo
+
+Northwind Finance Limited
+IT Vendor Management Standard
+Version 2.0, effective 15 January 2025
+Owner: Head of Technology Operations
+
+1. Scope
+This standard covers the selection, contracting and oversight of vendors that
+provide information technology services to Northwind Finance, including cloud
+hosting, software as a service, managed security services and identity
+verification.
+
+2. Vendor selection
+2.1 Candidate vendors are shortlisted by the requesting business unit and
+    reviewed by procurement for commercial terms.
+2.2 A technical evaluation is performed by the architecture team for vendors
+    that will process customer data.
+
+3. Due diligence
+3.1 Before signature, the vendor completes the standard security questionnaire.
+3.2 Financial statements are requested for vendors with annual contract value
+    above twenty five lakh rupees.
+3.3 Due diligence is not repeated after onboarding unless the vendor notifies a
+    material change.
+
+4. Contracting
+4.1 Contracts are drawn on the standard master services agreement template.
+4.2 The template includes confidentiality obligations and a data protection
+    schedule.
+4.3 Audit rights are included where the vendor agrees to them during
+    negotiation.
+
+5. Classification
+5.1 Vendors are recorded in the vendor register with a tier of strategic,
+    preferred or tactical, assigned by procurement based on spend.
+
+6. Oversight
+6.1 The vendor management team holds a quarterly service review with strategic
+    vendors.
+6.2 Incidents attributable to a vendor are logged in the incident system by the
+    service desk.
+
+7. Business continuity
+7.1 Vendors are asked to confirm that they maintain business continuity plans.
+7.2 Northwind tests its own recovery procedures annually for systems hosted in
+    the primary data centre.
+
+8. Exit
+8.1 Contracts include a notice period for termination.
+
+9. Reporting
+9.1 A summary of vendor spend is reported to the technology steering committee
+    each quarter.
+
+Appendix A - Register extract
+Veritas Identity Services Private Limited - identity verification - tier:
+preferred - contract owner: Arjun Nair, arjun.nair@northwind-finance.example
+Blue Harbour Cloud Services - infrastructure hosting - tier: strategic -
+contract owner: Priya Deshmukh, priya.deshmukh@northwind-finance.example

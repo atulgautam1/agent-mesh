@@ -1,0 +1,48 @@
+DOCUMENT_ID: rbi-cyber-incident-summary
+TITLE: RBI Cyber Security Framework - incident reporting (paraphrased summary)
+REGULATOR: RBI
+PROVENANCE: paraphrase
+SOURCE_URL: https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=10435
+
+IMPORTANT: Paraphrased summary prepared for the Agent Mesh demo dataset. Not
+regulatory text.
+
+Clause 1 - Board-approved cyber security policy
+Every entity must have a cyber security policy approved by its board, distinct
+from its broader IT policy, articulating the strategy for managing cyber risk
+in light of the entity's size, systems, technology stack and the nature of its
+business.
+
+Clause 2 - Incident reporting timeline
+Cyber security incidents, whether successful or attempted, must be reported to
+the regulator promptly. An initial report must reach the regulator within two
+to six hours of detection, depending on the reporting channel prescribed, and
+must be followed by a detailed root cause analysis once the investigation is
+complete.
+
+Clause 3 - Security operations centre
+Entities are expected to operate, or arrange access to, a security operations
+centre capable of continuous surveillance, with the ability to detect and
+respond to anomalous activity outside business hours.
+
+Clause 4 - Vulnerability management
+Vulnerability assessment and penetration testing must be conducted on
+internet-facing applications and critical internal systems at defined
+intervals, and identified vulnerabilities must be remediated within timelines
+determined by severity.
+
+Clause 5 - Access control
+Access to critical systems must follow least privilege. Privileged access must
+be granted only on a need basis, logged, and reviewed periodically. Default
+credentials must be changed before a system is placed in production.
+
+Clause 6 - Crisis management plan
+A cyber crisis management plan must define escalation paths, decision rights
+and communication protocols, including communication with customers and with
+the regulator, and must be tested at least annually.
+
+Clause 7 - Vendor risk
+Where IT services are provided by third parties, the entity must ensure that
+the contractual arrangements require the provider to report incidents to the
+entity within a timeframe that allows the entity to meet its own reporting
+obligation to the regulator.

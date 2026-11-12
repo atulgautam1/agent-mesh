@@ -1,0 +1,78 @@
+DOCUMENT_ID: int-kyc-policy-v3
+TITLE: Northwind Finance - Customer Onboarding and KYC Policy v3.1
+REGULATOR: INTERNAL
+PROVENANCE: synthetic
+SOURCE_URL: n/a - synthetic internal policy written for the Agent Mesh demo
+
+Northwind Finance Limited
+Customer Onboarding and KYC Policy
+Version 3.1, effective 01 April 2025
+Owner: Head of Compliance Operations
+
+1. Purpose
+This policy sets out how Northwind Finance identifies and verifies customers at
+onboarding and how customer risk is assessed. It applies to all retail and small
+business lending products originated through the branch network and the mobile
+application.
+
+2. Customer acceptance
+2.1 Accounts are opened only in the name of the applicant. Applications in
+    fictitious or anonymous names are rejected at intake.
+2.2 Where an applicant is unable to provide a valid identity document, the
+    application is held in a pending queue and the branch manager is notified.
+2.3 Products are not offered to applicants resident in jurisdictions on the
+    group restricted list.
+
+3. Identification
+3.1 Identity is verified against one government-issued photo identity document
+    and one proof of address. Documents are imaged and stored in the onboarding
+    system.
+3.2 For digital onboarding, identity is verified through the third-party
+    verification service operated by Veritas Identity Services Private Limited.
+3.3 Where the address on the identity document is not the current address, the
+    applicant is asked to upload a recent utility bill. If the applicant does
+    not upload one, the account remains open and the operations team follows up
+    by email.
+
+4. Risk categorisation
+4.1 Each customer is assigned a risk band of standard or elevated at the point
+    of onboarding, based on product type and declared income.
+4.2 Elevated risk customers are referred to the compliance team for a secondary
+    check before disbursal.
+
+5. Ongoing monitoring
+5.1 The transaction monitoring system generates alerts for transactions above
+    the configured threshold. Alerts are reviewed by the operations team.
+5.2 Alerts that the operations team cannot clear are escalated to compliance.
+
+6. Reporting
+6.1 Suspicious activity identified by the compliance team is reported to the
+    Financial Intelligence Unit by the compliance officer.
+6.2 The compliance officer maintains the reporting log.
+
+7. Records
+7.1 Onboarding documents are retained in the onboarding system for three years
+    from the date of account closure, after which they are purged automatically
+    by the retention job.
+7.2 Paper applications collected at branches are scanned and the physical copies
+    are destroyed at the end of the quarter.
+
+8. Outsourced verification
+8.1 Identity verification is performed by Veritas Identity Services Private
+    Limited under a master services agreement signed in 2022.
+8.2 Service levels are reviewed by the vendor management team on an annual
+    basis.
+
+9. Training
+9.1 New joiners in customer-facing roles complete the onboarding compliance
+    module within 90 days of joining.
+
+10. Review
+This policy is reviewed by the Head of Compliance Operations when a material
+change occurs.
+
+Appendix A - Contacts
+Policy owner: Meera Raghavan, Head of Compliance Operations,
+meera.raghavan@northwind-finance.example, +91 9845012345
+Escalation: Sanjay Puri, Chief Risk Officer, sanjay.puri@northwind-finance.example
+Vendor contact: accounts payable reference a/c no. 918273645501, IFSC NWFB0001234
