@@ -1,0 +1,144 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  # Every job runs against the mock provider. No job needs a paid API key, and
+  # none is configured, so a PR from a fork runs the full suite.
+  AGENTMESH_MODEL_PROVIDER: mock
+  AGENTMESH_APPROVAL_SIGNING_KEY: ci-signing-key-not-a-secret
+  AGENTMESH_LOG_LEVEL: WARNING
+  PYTHONPATH: src
+
+jobs:
+  quality:
+    name: Lint and type check
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: pyproject.toml
+
+      - name: Install
+        run: |
+          python -m pip install --upgrade pip
+          pip install -e ".[dev,ui]"
+
+      - name: Ruff
+        run: ruff check src tests ui scripts
+
+      - name: Ruff format check
+        run: ruff format --check src tests ui scripts
+        continue-on-error: true
+
+      - name: Mypy
+        run: mypy
+
+  test:
+    name: Tests (py${{ matrix.python-version }})
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.11", "3.12"]
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: ${{ matrix.python-version }}
+          cache: pip
+          cache-dependency-path: pyproject.toml
+
+      - name: Install
+        run: |
+          python -m pip install --upgrade pip
+          pip install -e ".[dev,ui]"
+
+      - name: Install spaCy model
+        # Presidio would otherwise download a model mid-test; the PII tests
+        # assert on which engine ran, so this keeps the result deterministic.
+        run: python -m spacy download en_core_web_sm
+
+      - name: Unit tests
+        run: pytest tests/unit -v --tb=short
+
+      - name: Integration tests
+        # These spawn the three MCP servers over stdio and run a real A2A hop.
+        run: pytest tests/integration -v --tb=short
+
+      - name: Security tests
+        run: pytest tests/security -v --tb=short
+
+      - name: End-to-end tests
+        run: pytest tests/e2e -v --tb=short
+
+  startup:
+    name: Imports and service startup
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: pyproject.toml
+
+      - name: Install
+        run: |
+          python -m pip install --upgrade pip
+          pip install -e ".[dev,ui]"
+          python -m spacy download en_core_web_sm
+
+      - name: Import every module
+        run: python scripts/check_imports.py
+
+      - name: Start the services and exercise the approval flow
+        # A smoke test against the real processes: if the mesh cannot start and
+        # complete one review end to end, the build fails here rather than in
+        # someone's first `docker compose up`.
+        run: python scripts/smoke_test.py
+
+  docker:
+    name: Docker build
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: docker/setup-buildx-action@v3
+
+      - name: Validate compose file
+        run: docker compose config --quiet
+
+      - name: Build image
+        uses: docker/build-push-action@v6
+        with:
+          context: .
+          push: false
+          load: true
+          tags: agent-mesh:ci
+          cache-from: type=gha
+          cache-to: type=gha,mode=max
+
+      - name: Check the entrypoints resolve in the image
+        run: |
+          docker run --rm agent-mesh:ci python -c "
+          from agentmesh.api.main import create_app
+          from agentmesh.agents.research.a2a_server import build_app
+          from agentmesh.mcp_servers.documents.index import get_index
+          print('documents indexed:', len(get_index().list_documents()))
+          print('entrypoints import cleanly')
+          "

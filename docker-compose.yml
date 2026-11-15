@@ -1,0 +1,108 @@
+# docker compose up --build
+#
+#   API      http://localhost:8000/docs
+#   Research http://localhost:8100/.well-known/agent-card.json
+#   UI       http://localhost:8501
+#
+# The default provider is the mock, so this runs with no API keys. Set
+# AGENTMESH_MODEL_PROVIDER and the matching key in .env to use a real one.
+
+name: agent-mesh
+
+x-common: &common
+  build:
+    context: .
+    dockerfile: Dockerfile
+  env_file:
+    - path: .env
+      required: false
+  environment: &common-env
+    AGENTMESH_ENVIRONMENT: docker
+    AGENTMESH_LOG_FORMAT: json
+    AGENTMESH_LOG_LEVEL: ${AGENTMESH_LOG_LEVEL:-INFO}
+    AGENTMESH_MODEL_PROVIDER: ${AGENTMESH_MODEL_PROVIDER:-mock}
+    # Must be identical in the API and in whichever container runs the
+    # ticketing MCP server, or no approval will ever verify.
+    AGENTMESH_APPROVAL_SIGNING_KEY: ${AGENTMESH_APPROVAL_SIGNING_KEY:-dev-only-change-me}
+    AGENTMESH_DATA_DIR: /app/data
+    AGENTMESH_STATE_DIR: /app/var
+  restart: unless-stopped
+
+services:
+  research-agent:
+    <<: *common
+    container_name: agentmesh-research
+    command: ["python", "-m", "agentmesh.agents.research.a2a_server"]
+    environment:
+      <<: *common-env
+      AGENTMESH_RESEARCH_AGENT_URL: http://research-agent:8100/
+    ports:
+      - "8100:8100"
+    volumes:
+      # Read-only: the research agent must never write to the corpus.
+      - ./data:/app/data:ro
+    healthcheck:
+      test: ["CMD", "curl", "-fsS", "http://localhost:8100/health"]
+      interval: 10s
+      timeout: 5s
+      retries: 6
+      start_period: 40s
+
+  api:
+    <<: *common
+    container_name: agentmesh-api
+    command: ["python", "-m", "agentmesh.api.main"]
+    environment:
+      <<: *common-env
+      # Service name, not localhost: the A2A hop crosses the container network.
+      AGENTMESH_RESEARCH_AGENT_URL: http://research-agent:8100/
+      AGENTMESH_API_BASE_URL: http://api:8000
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./data:/app/data:ro
+      # Tickets, the audit trail and the LangGraph checkpoints live here. The
+      # volume is what makes a review that is waiting for approval survive
+      # `docker compose restart`.
+      - agentmesh-state:/app/var
+    depends_on:
+      research-agent:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "curl", "-fsS", "http://localhost:8000/health"]
+      interval: 10s
+      timeout: 5s
+      retries: 6
+      start_period: 60s
+
+  ui:
+    <<: *common
+    container_name: agentmesh-ui
+    command:
+      - streamlit
+      - run
+      - ui/streamlit_app.py
+      - --server.port=8501
+      - --server.address=0.0.0.0
+      - --server.headless=true
+      - --browser.gatherUsageStats=false
+    environment:
+      <<: *common-env
+      AGENTMESH_API_BASE_URL: http://api:8000
+    ports:
+      - "8501:8501"
+    volumes:
+      - ./data:/app/data:ro
+    depends_on:
+      api:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "curl", "-fsS", "http://localhost:8501/_stcore/health"]
+      interval: 15s
+      timeout: 5s
+      retries: 5
+      start_period: 30s
+
+volumes:
+  agentmesh-state:
+    driver: local
